@@ -1,8 +1,8 @@
 {
-  "version": "1.1.48",
-  "download_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v1.1.48/LockonTools.exe",
-  "exe_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v1.1.48/LockonTools.exe",
-  "notes": "Aktualizacja LockOnTool",
+  "version": "1.1.49",
+  "download_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v1.1.49/LockonTools.exe",
+  "exe_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v1.1.49/LockonTools.exe",
+  "notes": "Naprawa błędów wysyłki zestawień, komunikacji HTTPS i mechanizmu aktualizacji.",
   "required": false,
   "order_panel_version": "0.4.24",
   "order_panel_download_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v0.4.24/LockonOrderPanel.zip",
@@ -24,5 +24,8 @@
       "sha256": "eaf99e0cd0cc1a8f970258e2827b17c255b5c4b17733e32855fcbd6e5eddff49",
       "destination": "modules/WydatkiZestawienia/WydatkiZestawienia.exe"
     }
-  ]
+  ],
+  "sha256": "26a501d7921cac5a1d8def34c39cb80d1701ba92b949b0fc1c905140e32d9957",
+  "updater_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v1.1.49/LockonUpdater.exe",
+  "updater_sha256": "0a80d22a5989807f21d6068210aeb7db7aa98019b22973f9ab29aee40ab11487"
 }
