@@ -25,7 +25,7 @@
       "destination": "modules/WydatkiZestawienia/WydatkiZestawienia.exe"
     }
   ],
-  "sha256": "26a501d7921cac5a1d8def34c39cb80d1701ba92b949b0fc1c905140e32d9957",
+  "sha256": "c9c65a601b1c033464204af1f4f03286f08833f36210218072a6c7a87e30fb9d",
   "updater_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v1.1.49/LockonUpdater.exe",
   "updater_sha256": "0a80d22a5989807f21d6068210aeb7db7aa98019b22973f9ab29aee40ab11487"
 }
