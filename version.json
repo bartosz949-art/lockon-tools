@@ -4,9 +4,9 @@
   "exe_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v1.1.50/LockonTools.exe",
   "notes": "Aktualizacja Lockon Tools",
   "required": false,
-  "order_panel_version": "0.4.24",
-  "order_panel_download_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v0.4.24/LockonOrderPanel.zip",
-  "order_panel_notes": "• Usprawniono automatyczne wyszukiwanie brakujących produktów w kolejnych hurtowniach.\n• Dodano podgląd postępu budowania koszyków i historię sprawdzanych hurtowni.\n• Usprawniono logowanie i weryfikację aktywności sesji.\n• Dodano informacje o aktualności i wiarygodności cen hurtowych.\n• Poprawiono kalkulację cen opakowań wielosztukowych.\n• Przygotowano obsługę automatycznie aktualizowanego katalogu centralnego.\n• Poprawiono stabilność i bezpieczeństwo realizacji zamówień.",
+  "order_panel_version": "0.4.25",
+  "order_panel_download_url": "https://github.com/bartosz949-art/lockon-tools/releases/download/v0.4.25/LockonOrderPanel.zip",
+  "order_panel_notes": "Aktualizacja Panel zamówień",
   "modules": [
     {
       "id": "vademecum",
